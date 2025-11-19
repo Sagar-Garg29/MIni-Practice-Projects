@@ -1,0 +1,23 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #212121;
+}
+#clock{
+    color: aliceblue;
+    background-color: orange;
+    font-size: large;
+    padding: 25px;
+    width: 200px;
+    border-radius: 5px;
+    margin: 5px;
+    
+}
+#center{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    flex-direction: column;
+}

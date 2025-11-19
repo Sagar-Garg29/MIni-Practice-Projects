@@ -1,0 +1,17 @@
+body{
+    display: flex;
+    height: 100vh;
+    background-color: gray;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    
+}
+button{
+    border-radius: 5px;
+    border: black solid;
+    background-color: aliceblue;
+    color: black;
+    font-size: 20px;
+}
+

@@ -1,0 +1,33 @@
+body{
+    background-color: #212121;
+    
+}
+h1,h2{
+    color: aliceblue;
+    text-align: center;
+}
+#container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    background-color: gray;
+    align-items: center;
+    
+}
+input{
+    width: 200px;
+}
+button{
+    color: aliceblue;
+    background-color: black;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+#start{
+    background-color: #212121;
+    color: aliceblue;
+    padding: 2px;
+    margin: 5px;
+    border-radius: 5px;
+}
